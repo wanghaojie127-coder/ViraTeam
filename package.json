@@ -1,0 +1,32 @@
+{
+  "name": "virateam",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/prepare-sites-build.mjs",
+    "preview": "vite preview",
+    "test:sites": "node --test tests/sites-worker.test.mjs",
+    "start": "node server/start.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "format:check": "prettier --check src server shared tests/{client,api.test,model.test,commerce.test,production.test}.mjs vite.config.mjs index.html"
+  },
+  "dependencies": {
+    "lucide-react": "1.94.0",
+    "papaparse": "5.7.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-markdown": "10.1.0",
+    "remark-gfm": "4.0.1"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "description": "Self-hosted workspace for cross-border commerce teams",
+  "devDependencies": {
+    "@vitejs/plugin-react": "5.0.4",
+    "prettier": "3.6.2",
+    "vite": "6.4.6"
+  }
+}
